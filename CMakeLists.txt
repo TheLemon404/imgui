@@ -12,6 +12,7 @@ add_library(imgui STATIC
  # The core ImGui files
  imconfig.h
  imgui.h
+ imgui_demo.cpp
  imgui.cpp
  imgui_draw.cpp
  imgui_internal.h
