@@ -23,5 +23,5 @@ add_library(imgui STATIC
  imstb_truetype.h
 )
 
-target_include_directories(imgui PUBLIC .)
+target_include_directories(imgui PUBLIC . misc/cpp)
 target_link_libraries(imgui PRIVATE webgpu SDL3::SDL3)
